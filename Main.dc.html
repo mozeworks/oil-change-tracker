@@ -1,0 +1,146 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0f172a;
+      color: #eef2ff;
+    }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 16px 12px;
+      border-bottom: 1px solid #2a3651;
+    }
+
+    header h1 {
+      font-size: 22px;
+      margin: 0;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+    }
+
+    .fab {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: none;
+      background: #38bdf8;
+      color: #04202e;
+      font-size: 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(56, 189, 248, 0.35);
+    }
+
+    .content {
+      flex: 1;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .car-card {
+      background: #17213a;
+      border: 1px solid #2a3651;
+      border-radius: 16px;
+      padding: 16px;
+      cursor: pointer;
+    }
+
+    .car-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 6px;
+      height: 100%;
+      background: #38bdf8;
+    }
+
+    .car-name {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0 0 12px 0;
+    }
+
+    .empty-state {
+      flex: 1;
+      text-align: center;
+      padding: 60px 20px;
+      color: #94a3b8;
+    }
+
+    .empty-state .emoji {
+      font-size: 44px;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .btn-primary {
+      padding: 12px 24px;
+      background: #38bdf8;
+      color: #04202e;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 18px;
+    }
+  </style>
+</helmet>
+
+<div class="container">
+  <header>
+    <div>
+      <h1>Oil Tracker</h1>
+    </div>
+    <button class="fab">+</button>
+  </header>
+
+  <div class="content">
+    <div class="car-card">
+      <h2 class="car-name">Mom's Corolla</h2>
+      <p>Status: Good (3,200 mi remaining)</p>
+    </div>
+  </div>
+
+  <div class="empty-state">
+    <span class="emoji">🛢️</span>
+    <div>No cars yet</div>
+    <button class="btn-primary">Add your first car</button>
+  </div>
+</div>
+
+</x-dc>
+<script data-dc-script data-props='{}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
