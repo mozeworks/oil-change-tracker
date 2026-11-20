@@ -162,7 +162,7 @@ function renderCard(car) {
         </div>
         <div class="detail-item">
           <div class="detail-label">Manufacturer Interval</div>
-          <div class="detail-value">${car.mfgInterval.toLocaleString()} mi</div>
+          <div class="detail-value">${car.mfgInterval.toLocaleString()} mi <span class="detail-note">· using ${halfInterval(car).toLocaleString()}</span></div>
         </div>
         <div class="detail-item">
           <div class="detail-label">Next Due (miles)</div>

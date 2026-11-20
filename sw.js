@@ -1,4 +1,4 @@
-const CACHE = "oil-tracker-v6";
+const CACHE = "oil-tracker-v7";
 const ASSETS = [
   "./",
   "index.html",

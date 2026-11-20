@@ -266,6 +266,13 @@ header.top .subtitle {
   font-weight: 600;
 }
 
+.detail-note {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.55;
+  white-space: nowrap;
+}
+
 .card-actions {
   display: grid;
   grid-template-columns: 1fr 1fr;
